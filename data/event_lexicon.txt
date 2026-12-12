@@ -1,0 +1,9 @@
+# Event-cue lexicon L_T (regular expressions; fixed at the training cut-off 2022Q4)
+# --- applied to newmm-segmented text (TF-IDF models); replacement token: EVT
+COVID   = (?i)\S*covid\S*|โควิด|โคโรน่า|ไวรัส|ศบค\.?|วัคซีน|ATK|กักตัว|สายพันธุ์|\S*ติดเชื้อ|\S*ระบาด|เคอร์ฟิว|แซนด์\S*|โอ มิ ครอน|ล็อก ดาวน์|ล็อค ดาวน์|ล็อกดาวน์
+APRIORI = (?i)น้ำท่วม|อุทกภัย|น้ำป่า|\S*พายุ\S*|\S*ไต้ฝุ่น|ภัยแล้ง|รัสเซีย|ยูเครน|\S*ฝุ่น\S*|pm2\.5
+# --- applied to raw text (WangchanBERTa); replacement string: evt
+RAW_COVID   = (?i)covid[\s-]*19|covid|โควิด(?:[\s-]*19)?|โคโรน่า|ไวรัส|ศบค\.?|วัคซีน|ATK|กักตัว|สายพันธุ์|ติดเชื้อ|ระบาด|เคอร์ฟิว|แซนด์บ็อกซ์|โอมิครอน|ล็[อ]?[กค]ดาวน์
+RAW_APRIORI = (?i)น้ำท่วม|อุทกภัย|น้ำป่า|พายุ|ไต้ฝุ่น|ภัยแล้ง|รัสเซีย|ยูเครน|ฝุ่น|pm\s?2\.5
+# --- NOT part of L_T: test-period terms used only for the leaky reference in the TF-IDF ablation
+LEAKY_EXTRA = ทรัมป์|แผ่นดินไหว

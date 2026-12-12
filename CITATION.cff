@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset or code, please cite it as below."
+title: "Event-Invariant Fine-Tuning for Business Disruption Detection in Thai News under Temporal Shift: data and code"
+type: dataset
+authors:
+  - family-names: Sarawan
+    given-names: Kamthorn
+    orcid: "https://orcid.org/0009-0001-9177-2836"
+    affiliation: "Kalasin University"
+  - family-names: Chantima
+    given-names: Phoori
+    orcid: "https://orcid.org/0009-0003-0676-9988"
+    affiliation: "Kalasin University"
+  - family-names: Khumla
+    given-names: Pornsiri
+    orcid: "https://orcid.org/0009-0003-0223-2198"
+    affiliation: "Kalasin University"
+version: "1.0.0"
+date-released: "2026-12-12"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Thai language
+  - news classification
+  - temporal shift
+  - event masking
+  - synthetic data augmentation

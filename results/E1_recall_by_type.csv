@@ -1,0 +1,8 @@
+﻿,E,F,M,O,P
+"TF-IDF content, mask=none",0.667,0.75,0.353,0.233,0.667
+"TF-IDF content, mask=covid_EVT",0.667,0.667,0.294,0.1,0.667
+"TF-IDF content, mask=full_EVT (leaky)",0.667,0.833,0.294,0.167,0.667
+"TF-IDF content, mask=apriori_EVT",0.667,0.833,0.294,0.1,0.667
+"TF-IDF content, mask=apriori_DROP",0.667,0.75,0.353,0.2,0.667
+"TF-IDF content, mask=apriori_TYPED",0.667,0.833,0.294,0.133,0.667
+n_pos,6.0,12.0,17.0,30.0,3.0

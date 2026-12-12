@@ -1,0 +1,6 @@
+﻿metric,n_seeds,mean_diff,sd_diff,n_positive,wilcoxon_p
+pr_auc,10,0.0296,0.0293,9,0.0039
+f1_valthr,10,0.1158,0.0499,10,0.002
+f1_eval_after_2023Q2_recalib,10,0.0319,0.0284,10,0.002
+f1_oracle,10,0.0316,0.0318,9,0.0039
+R_at_P80,10,0.0838,0.0537,9,0.0039

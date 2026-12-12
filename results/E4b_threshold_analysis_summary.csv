@@ -1,0 +1,5 @@
+﻿,pr_auc,pr_auc,f1_valthr,f1_valthr,n_pred_valthr,n_pred_valthr,em_prev,em_prev,f1_em,f1_em,f1_eval_after_2023Q2_valthr,f1_eval_after_2023Q2_valthr,f1_eval_after_2023Q2_recalib,f1_eval_after_2023Q2_recalib,f1_eval_after_2023Q4_valthr,f1_eval_after_2023Q4_valthr,f1_eval_after_2023Q4_recalib,f1_eval_after_2023Q4_recalib,f1_oracle,f1_oracle,R_at_P80,R_at_P80
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+variant,,,,,,,,,,,,,,,,,,,,,,
+content,0.664,0.029,0.481,0.049,28.1,5.343,0.024,0.007,0.388,0.084,0.475,0.05,0.588,0.029,0.471,0.054,0.58,0.04,0.623,0.031,0.406,0.047
+evt+syn,0.694,0.016,0.596,0.028,38.9,2.885,0.038,0.008,0.541,0.084,0.601,0.029,0.62,0.021,0.609,0.027,0.617,0.024,0.655,0.016,0.49,0.04

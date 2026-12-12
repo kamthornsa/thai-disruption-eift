@@ -1,0 +1,47 @@
+{
+ "RUN": {
+  "tfidf": true,
+  "loeo": true,
+  "augment": true,
+  "stability": true,
+  "bert": true,
+  "llm_zeroshot": false,
+  "llm_synth": false
+ },
+ "SPLIT": "2022Q4",
+ "B_BOOT": 2000,
+ "RNG": 42,
+ "BERT": {
+  "model": "airesearch/wangchanberta-base-att-spm-uncased",
+  "max_len": 416,
+  "epochs": 4,
+  "lr": 3e-05,
+  "batch": 16,
+  "warmup": 0.1,
+  "weight_decay": 0.01,
+  "seeds": [
+   13,
+   42,
+   2024
+  ],
+  "variants": [
+   "content",
+   "weak_d4",
+   "evt",
+   "content+syn",
+   "evt+syn"
+  ],
+  "val_frac": 0.15
+ },
+ "LLM": {
+  "provider": "anthropic",
+  "model": "",
+  "base_url": null,
+  "key_name": "LLM_API_KEY",
+  "max_chars": 3000,
+  "zs_temperature": 0.0,
+  "synth_temperature": 0.7,
+  "synth_per_cell": 25
+ },
+ "started": "2026-11-12 14:35:05"
+}
